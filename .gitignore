@@ -1,0 +1,25 @@
+# Node / Electron
+node_modules/
+release/
+dist/
+npm-debug.log*
+
+# Android / Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
